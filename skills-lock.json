@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skills": {
+    "awwwards-atlas": {
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github",
+      "skillPath": "skills/awwwards-atlas/SKILL.md",
+      "computedHash": "b144b763437062e471a937eb64aebdefdd5c06a7224479fe9064b8a4e280eaa3"
+    },
+    "awwwards-design-md": {
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github",
+      "skillPath": "skills/awwwards-design-md/SKILL.md",
+      "computedHash": "6ddab78f64bb0469f315ee77737648cbb0ad4d956e9a2f05346638b594cfabf7"
+    },
+    "awwwards-doctor": {
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github",
+      "skillPath": "skills/awwwards-doctor/SKILL.md",
+      "computedHash": "29e69842359b9cf87902d85cddabaaa18802a12dd98df18b45c04290f46d26c7"
+    },
+    "awwwards-inspiration": {
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github",
+      "skillPath": "skills/awwwards-inspiration/SKILL.md",
+      "computedHash": "8200652556b885696f02905d8dc88bd9ea246ee08786c8b7fa27febbd293c584"
+    },
+    "awwwards-motion-study": {
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github",
+      "skillPath": "skills/awwwards-motion-study/SKILL.md",
+      "computedHash": "47158a0a2dcd7b6accfd0d574db0478547a34f795aee4938ff4d11210499c757"
+    },
+    "awwwards-section-loop": {
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github",
+      "skillPath": "skills/awwwards-section-loop/SKILL.md",
+      "computedHash": "c35befdfa54353e92e4dfa1cfbe71a65c2b896cb50d5579c19d1f0505776a15f"
+    },
+    "awwwards-setup": {
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github",
+      "skillPath": "skills/awwwards-setup/SKILL.md",
+      "computedHash": "3f087103046513117c90d9295a97d8b4334ebee555be9846ef0699633ada7cb4"
+    },
+    "motion-authoring": {
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github",
+      "skillPath": "skills/motion-authoring/SKILL.md",
+      "computedHash": "ce2534129ad738cea361ed3c9cc182e8d7de095fad9d7f06e0fac8428f0dee2e"
+    },
+    "recreate": {
+      "source": "INSANE0777/awwwards-skills",
+      "sourceType": "github",
+      "skillPath": "skills/recreate/SKILL.md",
+      "computedHash": "a7f70aee8b4d441d3d4e35e061238b40dfac082d8bed12cb71de0b605dbba2b7"
+    }
+  }
+}

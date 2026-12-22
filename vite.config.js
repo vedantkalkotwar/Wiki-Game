@@ -1,6 +1,6 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import wiki from "./src/wiki.js";
+import wiki from "./api/wiki.js";
 
 export default defineConfig({
   plugins: [

@@ -9,3 +9,8 @@
 .article-body table.infobox{display:table;float:right;width:auto;max-width:min(42%,360px);margin:0 0 18px 24px;font:13px/1.45 'DM Sans',sans-serif;background:var(--soft);border:1px solid var(--line)}.article-body table.infobox th,.article-body table.infobox td{border:1px solid var(--line)}.article-body table.wikitable{display:table;width:auto;max-width:100%;border-collapse:collapse}.article-body .thumb,.article-body .thumbinner{max-width:100%;height:auto}.article-body .thumb.tright,.article-body .tright{float:right;margin:4px 0 18px 22px;max-width:42%}.article-body .thumb.tleft,.article-body .tleft{float:left;margin:4px 22px 18px 0;max-width:42%}.article-body .thumb img,.article-body .thumbinner img{max-width:100%}.article-body .mw-parser-output:after{content:'';display:table;clear:both}@media(max-width:680px){.article-body table.infobox{float:none;max-width:100%;margin:0 auto 18px}.article-body .thumb.tright,.article-body .tright,.article-body .thumb.tleft,.article-body .tleft{float:none;margin:12px auto;max-width:100%}}
 
 .wiki-frame{display:block;width:100%;height:calc(100vh - 270px);min-height:650px;border:0;background:#fff}@media(max-width:680px){.wiki-frame{height:75vh;min-height:650px}}
+
+.victory-eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:2px}
+.trophy-mark{position:relative}
+.sparkles{position:absolute;top:-8px;right:-8px;display:flex;gap:3px;opacity:0.9}
+.modal-backdrop{display:grid;place-items:center}
